@@ -1,0 +1,12 @@
+; The look pass as a shared material, so that every pocket uses the same values.
+; Tune it live in `DreamProbe.tscn`, then write the values back here.
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://scenes/dream/DreamLook.gdshader" id="1_shader"]
+
+[resource]
+shader = ExtResource("1_shader")
+shader_parameter/levels = 2
+shader_parameter/white_clamp = 0.4
+shader_parameter/signal_chroma = 0.04
+shader_parameter/dither_strength = 0.75

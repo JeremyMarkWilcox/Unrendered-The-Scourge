@@ -1,0 +1,26 @@
+; The Dream's environment, shared by every pocket so that they all have the same ambient light and fog.
+; To use it, drag this file into the `Environment` slot of the pocket's `WorldEnvironment`.
+;
+; Fog is off. It measures distance from the camera, so it cannot mark a pocket's border;
+; `PocketBounds.BorderShell` does that. If you turn it on, keep the fog colour exactly grey, because
+; `DreamLook.gdshader` turns anything with colour in it white.
+;
+; If a colour tint shows up in a pocket, check that its `SubViewportContainer` has `stretch_shrink` set
+; to 4 and `texture_filter` set to Nearest.
+[gd_resource type="Environment" format=3]
+
+[resource]
+background_mode = 1
+ambient_light_source = 2
+ambient_light_color = Color(1, 1, 1, 1)
+ambient_light_energy = 0.04
+fog_enabled = false
+fog_mode = 1
+fog_light_color = Color(0.6, 0.6, 0.6, 1)
+fog_light_energy = 1.0
+fog_density = 1.0
+fog_aerial_perspective = 0.0
+fog_sky_affect = 0.0
+fog_depth_curve = 1.0
+fog_depth_begin = 10.0
+fog_depth_end = 26.0

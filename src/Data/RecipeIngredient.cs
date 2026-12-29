@@ -1,0 +1,11 @@
+using Godot;
+
+namespace Unrendered.Data;
+
+/// <summary>One line of a recipe: how much of what goes in.</summary>
+[GlobalClass]
+public partial class RecipeIngredient : Resource
+{
+    [Export] public string ItemId { get; set; } = "";
+    [Export] public int Amount { get; set; } = 1;
+}
